@@ -19,7 +19,28 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./*"],
+      "@/frontend/*": ["./frontend/*"],
+      "@/backend/*": ["./backend/*"],
+      "@/database/*": ["./database/*"],
+      "@frontend/*": ["./frontend/*"],
+      "@backend/*": ["./backend/*"],
+      "@database/*": ["./database/*"],
+      "@/components/*": ["./frontend/components/*"],
+      "@/locales/*": ["./frontend/locales/*"],
+      "@/lib/auth": ["./backend/services/auth.service"],
+      "@/lib/cloudinary": ["./backend/services/cloudinary.service"],
+      "@/lib/slots": ["./backend/services/slots.service"],
+      "@/lib/store": ["./backend/services/store.service"],
+      "@/lib/studioConfig": ["./backend/services/studio.service"],
+      "@/lib/telegram": ["./backend/services/telegram.service"],
+      "@/lib/rateLimit": ["./backend/middleware/rateLimit"],
+      "@/lib/security": ["./backend/middleware/security"],
+      "@/lib/validation": ["./backend/middleware/validation"],
+      "@/lib/prisma": ["./database/client"],
+      "@/lib/*": ["./backend/services/*", "./backend/middleware/*", "./database/*"],
+      "@/types/studio": ["./database/types"],
+      "@/types/*": ["./database/*"]
     }
   },
   "include": [

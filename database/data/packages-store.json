@@ -1,0 +1,282 @@
+[
+  {
+    "id": "pkg-1",
+    "title": "መሰረታዊ የስቱዲዮ ፎቶ",
+    "titleEn": "Essential Studio Portrait",
+    "titleAm": "መሰረታዊ የስቱዲዮ ፎቶ",
+    "description": "ለማህበራዊ ሚዲያ፣ ለስራ ማመልከቻ (CV) ወይም ለግል ማስታወሻ የሚሆን ጥራት ያለው ፈጣን የስቱዲዮ ፎቶ ቀረፃ።",
+    "descriptionEn": "High-quality studio headshots and portraits perfect for profile pictures, CV/job applications, or personal memories.",
+    "descriptionAm": "ለማህበራዊ ሚዲያ፣ ለስራ ማመልከቻ (CV) ወይም ለግል ማስታወሻ የሚሆን ጥራት ያለው ፈጣን የስቱዲዮ ፎቶ ቀረፃ።",
+    "price": 1500,
+    "durationMin": 30,
+    "category": "STUDIO_PORTRAITS",
+    "features": [
+      "8 በከፍተኛ ጥራት ኤዲት የተደረጉ ፎቶዎች (8 Edited Photos)",
+      "1 የታተመና የተለበጠ (Laminated) ፎቶ በስጦታ",
+      "1 የአልባሳት ለውጥ (1 Outfit change)",
+      "ሙሉ ፎቶዎች በቴሌግራም ወይም በፍላሽ በ24 ሰዓት ውስጥ"
+    ],
+    "featuresEn": [
+      "8 High-res retouched digital photos",
+      "1 Free laminated keepsake photo print",
+      "1 Outfit change in studio",
+      "Delivery via Telegram or Flash in 24 hours"
+    ],
+    "featuresAm": [
+      "8 በከፍተኛ ጥራት ኤዲት የተደረጉ ፎቶዎች",
+      "1 የታተመና የተለበጠ (Laminated) ፎቶ በስጦታ",
+      "1 የአልባሳት ለውጥ",
+      "ሙሉ ፎቶዎች በቴሌግራም ወይም በፍላሽ በ24 ሰዓት ውስጥ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/people/smiling-man.jpg"
+  },
+  {
+    "id": "pkg-2",
+    "title": "ቪአይፒ የቅንጦት ስቱዲዮ ፎቶ",
+    "titleEn": "VIP Glamour Studio Session",
+    "titleAm": "ቪአይፒ የቅንጦት ስቱዲዮ ፎቶ",
+    "description": "በዘመናዊ መብራቶችና በተለያዩ የጀርባ ቀለሞች የሚነሳ፣ ለሞዴሊንግና ለየት ላሉ የግል ማስታወሻዎች የሚሆን ልዩ ቀረፃ።",
+    "descriptionEn": "Premium studio lighting, artistic color backdrops, and creative posing for models and style enthusiasts.",
+    "descriptionAm": "በዘመናዊ መብራቶችና በተለያዩ የጀርባ ቀለሞች የሚነሳ፣ ለሞዴሊንግና ለየት ላሉ የግል ማስታወሻዎች የሚሆን ልዩ ቀረፃ።",
+    "price": 3500,
+    "durationMin": 60,
+    "category": "STUDIO_PORTRAITS",
+    "features": [
+      "20 በከፍተኛ ጥራት የተስተካከሉ (Skin-retouched) ፎቶዎች",
+      "3 የአልባሳት ለውጥ ከተለያዩ የጀርባ ቀለሞች ጋር",
+      "1 መካከለኛ የሳሎን ግድግዳ ፍሬም ፎቶ (Medium Wall Frame)",
+      "አጭር የቲክቶክ/ሪልስ ቪዲዮ (Behind the Scenes Reel)",
+      "ሙሉ ፎቶዎች በኦሪጅናል ጥራት በፍላሽ"
+    ],
+    "featuresEn": [
+      "20 Professional skin-retouched photos",
+      "3 Outfit changes with varied studio backdrops",
+      "1 Medium wall-hanging frame print",
+      "Short Behind-The-Scenes video for TikTok/Reels",
+      "Full resolution delivery on USB flash drive"
+    ],
+    "featuresAm": [
+      "20 በከፍተኛ ጥራት የተስተካከሉ (Skin-retouched) ፎቶዎች",
+      "3 የአልባሳት ለውጥ ከተለያዩ የጀርባ ቀለሞች ጋር",
+      "1 መካከለኛ የሳሎን ግድግዳ ፍሬም ፎቶ",
+      "አጭር የቲክቶክ/ሪልስ ቪዲዮ (Behind the Scenes Reel)",
+      "ሙሉ ፎቶዎች በኦሪጅናል ጥራት በፍላሽ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/people/girl-urban-view.jpg"
+  },
+  {
+    "id": "pkg-3",
+    "title": "የሰርግ ሙሉ ቀን የክብር ቀረፃ",
+    "titleEn": "Gold Wedding Photo & Cinema",
+    "titleAm": "የሰርግ ሙሉ ቀን የክብር ቀረፃ",
+    "description": "ከጠዋት መልበስ ጀምሮ፣ በቤተክርስቲያን/ኒካህ፣ ፓርክ እና የምሽት የሆቴል ድግስ እስከ ኬክ መቁረጥ ድረስ ያለውን የማይረሳ ቀን በሙሉ የሚያስቀር።",
+    "descriptionEn": "Full-day comprehensive wedding coverage from morning bridal prep, ceremony, park shoot, to grand hall reception.",
+    "descriptionAm": "ከጠዋት መልበስ ጀምሮ፣ በቤተክርስቲያን/ኒካህ፣ ፓርክ እና የምሽት የሆቴል ድግስ እስከ ኬክ መቁረጥ ድረስ ያለውን የማይረሳ ቀን በሙሉ የሚያስቀር።",
+    "price": 38000,
+    "durationMin": 480,
+    "category": "WEDDINGS",
+    "features": [
+      "2 የፎቶ ባለሙያዎች + 1 የቪዲዮ ባለሙያ ከሙሉ ማቴሪያል ጋር",
+      "300+ የተመረጡና ኤዲት የተደረጉ ጥርት ያሉ ፎቶዎች",
+      "1 ትልቅ የቅንጦት የሰርግ ፎቶ አልበም (Leather Luxury Album)",
+      "1 ትልቅ የሳሎን ግድግዳ ፍሬም (Large Laminated Canvas Frame)",
+      "የሲኒማቲክ አጭር ቪዲዮ (Highlight Reel) + ሙሉ ቪዲዮ በፍላሽ",
+      "የሙሽሮች የፓርክ የፎቶና ቪዲዮ ቀረፃ"
+    ],
+    "featuresEn": [
+      "2 Senior Photographers + 1 Cinematic Videographer",
+      "300+ Fully edited high-resolution photos",
+      "1 Premium leather-bound wedding photo album",
+      "1 Large living room wall frame print",
+      "Cinematic highlight reel (3-5 min) + Full documentary video",
+      "Scenic outdoor park photoshoot included"
+    ],
+    "featuresAm": [
+      "2 የፎቶ ባለሙያዎች + 1 የቪዲዮ ባለሙያ ከሙሉ ማቴሪያል ጋር",
+      "300+ የተመረጡና ኤዲት የተደረጉ ጥርት ያሉ ፎቶዎች",
+      "1 ትልቅ የቅንጦት የሰርግ ፎቶ አልበም (Leather Luxury Album)",
+      "1 ትልቅ የሳሎን ግድግዳ ፍሬም (Large Laminated Canvas Frame)",
+      "የሲኒማቲክ አጭር ቪዲዮ (Highlight Reel) + ሙሉ ቪዲዮ በፍላሽ",
+      "የሙሽሮች የፓርክ የፎቶና ቪዲዮ ቀረፃ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/people/bicycle.jpg"
+  },
+  {
+    "id": "pkg-4",
+    "title": "የመልስ እና የጥምረት ባህላዊ ቀረፃ",
+    "titleEn": "Melse & Pre-Wedding Cultural Package",
+    "titleAm": "የመልስ እና የጥምረት ባህላዊ ቀረፃ",
+    "description": "የሀበሻ ባህላዊ አልባሳት ድምቀትን፣ ቄንጠኛ የጥምረት ቀረፃን እና የመልስ ደስታን የሚያስቀር ምርጥ ፓኬጅ።",
+    "descriptionEn": "Honoring Ethiopian heritage, Habesha Kemis, Kaba, and romantic pre-wedding moments.",
+    "descriptionAm": "የሀበሻ ባህላዊ አልባሳት ድምቀትን፣ ቄንጠኛ የጥምረት ቀረፃን እና የመልስ ደስታን የሚያስቀር ምርጥ ፓኬጅ።",
+    "price": 16000,
+    "durationMin": 240,
+    "category": "ENGAGEMENT_PREWEDDING",
+    "features": [
+      "የባህላዊ አልባሳትና ጌጣጌጥ ያማከለ የስቱዲዮና የውጪ ቀረፃ",
+      "100+ በከፍተኛ ጥራት የተስተካከሉ ፎቶዎች",
+      "1 ውብ የጠረጴዛ ወይም የግድግዳ ፍሬም ፎቶ",
+      "አጭር ማራኪ የባህላዊ ቪዲዮ ቅንብር (Cultural Reel)",
+      "ሙሉ ፎቶዎች በኦሪጅናል ጥራት በፍላሽ"
+    ],
+    "featuresEn": [
+      "Studio & outdoor session celebrating traditional Habesha attire",
+      "100+ High-res retouched photos",
+      "1 Elegant keepsake photo frame",
+      "Cinematic cultural music reel for social media",
+      "Full resolution delivery on USB flash drive"
+    ],
+    "featuresAm": [
+      "የባህላዊ አልባሳትና ጌጣጌጥ ያማከለ የስቱዲዮና የውጪ ቀረፃ",
+      "100+ በከፍተኛ ጥራት የተስተካከሉ ፎቶዎች",
+      "1 ውብ የጠረጴዛ ወይም የግድግዳ ፍሬም ፎቶ",
+      "አጭር ማራኪ የባህላዊ ቪዲዮ ቅንብር (Cultural Reel)",
+      "ሙሉ ፎቶዎች በኦሪጅናል ጥራት በፍላሽ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/landscapes/beach-boat.jpg"
+  },
+  {
+    "id": "pkg-5",
+    "title": "የምርቃት ልዩ ፓኬጅ",
+    "titleEn": "Graduation Milestone Gold",
+    "titleAm": "የምርቃት ልዩ ፓኬጅ",
+    "description": "የዓመታት ድካም ፍሬ የሚከበርበትን የምርቃት ቀን በጋዎን፣ ከቤተሰብ እና ከወዳጅ ዘመድ ጋር በደስታ የሚያስቀር።",
+    "descriptionEn": "Honoring academic success with professional cap & gown portraits and celebratory family sessions.",
+    "descriptionAm": "የዓመታት ድካም ፍሬ የሚከበርበትን የምርቃት ቀን በጋዎን፣ ከቤተሰብ እና ከወዳጅ ዘመድ ጋር በደስታ የሚያስቀር።",
+    "price": 4500,
+    "durationMin": 60,
+    "category": "GRADUATION",
+    "features": [
+      "በስቱዲዮ የክብር ጋዎንና ቆብ ለብሰው የሚነሱት ውብ ፎቶ",
+      "ከቤተሰብ፣ እናት/አባት እና ጓደኞች ጋር የሚደረግ የቡድን ፎቶ",
+      "18 በከፍተኛ ጥራት ኤዲት የተደረጉ ፎቶዎች",
+      "1 ትልቅ የተለበጠ (Laminated) የምርቃት ግድግዳ ፍሬም ፎቶ",
+      "ሙሉ ዲጂታል ፎቶዎች በቴሌግራም ወይም በፍላሽ"
+    ],
+    "featuresEn": [
+      "Studio cap & gown portrait session with pro lighting",
+      "Group portraits with parents, family, and close friends",
+      "18 Edited high-res portraits",
+      "1 Free large laminated graduation wall frame",
+      "Digital delivery via Telegram or Flash in 48 hours"
+    ],
+    "featuresAm": [
+      "በስቱዲዮ የክብር ጋዎንና ቆብ ለብሰው የሚነሱት ውብ ፎቶ",
+      "ከቤተሰብ፣ እናት/አባት እና ጓደኞች ጋር የሚደረግ የቡድን ፎቶ",
+      "18 በከፍተኛ ጥራት ኤዲት የተደረጉ ፎቶዎች",
+      "1 ትልቅ የተለበጠ (Laminated) የምርቃት ግድግዳ ፍሬም ፎቶ",
+      "ሙሉ ዲጂታል ፎቶዎች በቴሌግራም ወይም በፍላሽ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/people/smiling-man.jpg"
+  },
+  {
+    "id": "pkg-6",
+    "title": "የልደት በዓል እና የፓርቲ ድግስ",
+    "titleEn": "Birthday & Celebration Party",
+    "titleAm": "የልደት በዓል እና የፓርቲ ድግስ",
+    "description": "የልደት ኬክ መቁረጥን፣ ጭፈራን፣ የጓደኞች ሳቅ እና የድግሱን ድምቀት በስቱዲዮ ወይም በካፌ/ሬስቶራንት ቀርፆ የሚያስቀር።",
+    "descriptionEn": "Fun, vibrant live event coverage capturing cake cutting, cheerful toasts, and joyful moments with loved ones.",
+    "descriptionAm": "የልደት ኬክ መቁረጥን፣ ጭፈራን፣ የጓደኞች ሳቅ እና የድግሱን ድምቀት በስቱዲዮ ወይም በካፌ/ሬስቶራንት ቀርፆ የሚያስቀር።",
+    "price": 5500,
+    "durationMin": 150,
+    "category": "BIRTHDAYS",
+    "features": [
+      "በስቱዲዮ ወይም በካፌ/ሆቴል የሚደረግ የቀጥታ ስነ-ስርዓት ቀረፃ",
+      "60+ የተመረጡና ኤዲት የተደረጉ ጥርት ያሉ ፎቶዎች",
+      "አጭር የቲክቶክ/ኢንስታግራም ቪዲዮ (Birthday Highlights)",
+      "1 የታተመ የልደት ማስታወሻ ፍሬም ፎቶ",
+      "ሙሉ ፎቶዎች በቴሌግራም ወይም በፍላሽ"
+    ],
+    "featuresEn": [
+      "Live coverage at studio, cafe, or party hall",
+      "60+ High-res edited photos",
+      "Snappy video highlights reel for TikTok / Instagram",
+      "1 Free birthday keepsake photo frame",
+      "Fast digital delivery via Telegram or Flash"
+    ],
+    "featuresAm": [
+      "በስቱዲዮ ወይም በካፌ/ሆቴል የሚደረግ የቀጥታ ስነ-ስርዓት ቀረፃ",
+      "60+ የተመረጡና ኤዲት የተደረጉ ጥርት ያሉ ፎቶዎች",
+      "አጭር የቲክቶክ/ኢንስታግራም ቪዲዮ (Birthday Highlights)",
+      "1 የታተመ የልደት ማስታወሻ ፍሬም ፎቶ",
+      "ሙሉ ፎቶዎች በቴሌግራም ወይም በፍላሽ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/people/boy-snow-hoodie.jpg"
+  },
+  {
+    "id": "pkg-7",
+    "title": "የጨቅላ ህፃናት እና የእርግዝና ማስታወሻ",
+    "titleEn": "Maternity & Newborn Baby",
+    "titleAm": "የጨቅላ ህፃናት እና የእርግዝና ማስታወሻ",
+    "description": "ለእናትና አባት የህይወት ልዩ ምዕራፍ የሆነውን የእርግዝና ወቅት እና የተወለዱ ህፃናት የመጀመሪያ ወራት ፍቅር የሚያሳይ።",
+    "descriptionEn": "Tender, peaceful portraits celebrating pregnancy milestones and newborn baby milestones.",
+    "descriptionAm": "ለእናትና አባት የህይወት ልዩ ምዕራፍ የሆነውን የእርግዝና ወቅት እና የተወለዱ ህፃናት የመጀመሪያ ወራት ፍቅር የሚያሳይ።",
+    "price": 3800,
+    "durationMin": 75,
+    "category": "MATERNITY_BABY",
+    "features": [
+      "ለህፃናት ምቹ፣ ሞቃት እና ፀጥ ያለ የስቱዲዮ ድባብ",
+      "ለጨቅላ ህፃናት ተስማሚ ማራኪ አልባሳትና ቅርጫቶች",
+      "ከእናትና ከአባት ጋር የሚደረጉ የፍቅር ፎቶዎች",
+      "15 በልዩ ጥንቃቄ ኤዲት የተደረጉ ፎቶዎች",
+      "1 ውብ የጠረጴዛ ፍሬም ፎቶ በስጦታ"
+    ],
+    "featuresEn": [
+      "Warm, cozy, and sanitized studio environment tailored for babies",
+      "Cute baby milestone props, wraps, and baskets",
+      "Heartwarming portraits with mother, father, and siblings",
+      "15 Delicately retouched milestone photos",
+      "1 Free elegant desk keepsake frame"
+    ],
+    "featuresAm": [
+      "ለህፃናት ምቹ፣ ሞቃት እና ፀጥ ያለ የስቱዲዮ ድባብ",
+      "ለጨቅላ ህፃናት ተስማሚ ማራኪ አልባሳትና ቅርጫቶች",
+      "ከእናትና ከአባት ጋር የሚደረጉ የፍቅር ፎቶዎች",
+      "15 በልዩ ጥንቃቄ ኤዲት የተደረጉ ፎቶዎች",
+      "1 ውብ የጠረጴዛ ፍሬም ፎቶ በስጦታ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/people/girl-urban-view.jpg"
+  },
+  {
+    "id": "pkg-8",
+    "title": "4K ሲኒማቲክ ቪዲዮ እና የድሮን ቀረፃ",
+    "titleEn": "4K Cinema & Aerial Drone",
+    "titleAm": "4K ሲኒማቲክ ቪዲዮ እና የድሮን ቀረፃ",
+    "description": "ለትላልቅ ኩነቶች፣ ለሰርግ አጀብ እና ለንግድ ድርጅቶች በዘመናዊ 4K ካሜራዎች እና በድሮን የሚሰራ የላቀ የቪዲዮ ስራ።",
+    "descriptionEn": "Ultra HD 4K video production with aerial drone captures, cinematic color grading, and pro audio.",
+    "descriptionAm": "ለትላልቅ ኩነቶች፣ ለሰርግ አጀብ እና ለንግድ ድርጅቶች በዘመናዊ 4K ካሜራዎች እና በድሮን የሚሰራ የላቀ የቪዲዮ ስራ።",
+    "price": 24000,
+    "durationMin": 360,
+    "category": "VIDEOS",
+    "features": [
+      "ፍቃድ ያለው የድሮን የአየር ላይ እይታ (የሙሽራ መኪና አጀብ እና የቦታ እይታ)",
+      "4K ሲኒማ ካሜራ ከጊምባል ስቴቢላይዘር ጋር",
+      "ፕሮፌሽናል የድምፅና የከለር እርማት (Color Grading)",
+      "የሲኒማቲክ አጭር ቪዲዮ (Highlight Reel) + ሙሉ ቪዲዮ",
+      "በኦሪጅናል ጥራት በዩኤስቢ ፍላሽ (USB Flash) ርክክብ"
+    ],
+    "featuresEn": [
+      "Licensed aerial drone coverage for wedding convoys and event halls",
+      "4K cinema camera with gimbal stabilization",
+      "Studio-grade audio recording and cinematic color grading",
+      "Short cinematic highlight reel + Full documentary video",
+      "Delivered in original 4K on a custom USB flash drive"
+    ],
+    "featuresAm": [
+      "ፍቃድ ያለው የድሮን የአየር ላይ እይታ (የሙሽራ መኪና አጀብ እና የቦታ እይታ)",
+      "4K ሲኒማ ካሜራ ከጊምባል ስቴቢላይዘር ጋር",
+      "ፕሮፌሽናል የድምፅና የከለር እርማት (Color Grading)",
+      "የሲኒማቲክ አጭር ቪዲዮ (Highlight Reel) + ሙሉ ቪዲዮ",
+      "በኦሪጅናል ጥራት በዩኤስቢ ፍላሽ (USB Flash) ርክክብ"
+    ],
+    "active": true,
+    "image": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/people/kitchen-bar.jpg"
+  }
+]

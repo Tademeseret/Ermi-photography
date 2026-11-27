@@ -30,8 +30,23 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files
+.env*.local
+.env
+!.env.example
+
+# database local runtime secrets
+*.key
+*.pem
+
+# uploads
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# private runtime data & editor settings
+/database/data/admin-config.json
+/database/data/bookings-store.json
+.vscode/
 
 # vercel
 .vercel

@@ -1,0 +1,247 @@
+[
+  {
+    "url": "/uploads/photo_2026-10-24_16-19-19_1793696642700_dm4f.jpg",
+    "publicId": "local_photo_2026-10-24_16-19-19_1793696642700_dm4f.jpg",
+    "type": "PHOTO",
+    "category": "GRADUATION",
+    "featured": false,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait",
+    "id": "m-1793696642800-wck3s",
+    "images": [
+      "/uploads/photo_2026-10-24_16-19-19_1793696642700_dm4f.jpg",
+      "/uploads/photo_2026-10-24_16-19-28_1793696642703_lset.jpg",
+      "/uploads/photo_2026-10-24_16-19-32_1793696642706_w9jt.jpg"
+    ]
+  },
+  {
+    "id": "m-1793696606673-jdyj8",
+    "url": "/uploads/photo_2026-10-24_16-18-21_1793696606522_r8bj.jpg",
+    "publicId": "local_photo_2026-10-24_16-18-21_1793696606522_r8bj.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "featured": false,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait",
+    "images": [
+      "/uploads/photo_2026-10-24_16-18-21_1793696606522_r8bj.jpg",
+      "/uploads/photo_2026-10-24_16-18-24_1793696606526_y6eb.jpg",
+      "/uploads/photo_2026-10-24_16-18-27_1793696606535_bkf9.jpg",
+      "/uploads/photo_2026-10-24_16-18-31_1793696606541_so25.jpg"
+    ]
+  },
+  {
+    "id": "m-1793696518243-0xvf1",
+    "url": "/uploads/photo_2026-10-24_16-24-49_1793696518058_gy5x.jpg",
+    "publicId": "local_photo_2026-10-24_16-24-49_1793696518058_gy5x.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "featured": false,
+    "caption": "#1",
+    "captionEn": "#1",
+    "width": 720,
+    "height": 480,
+    "fit": "contain",
+    "position": "center",
+    "aspect": "portrait",
+    "images": [
+      "/uploads/photo_2026-10-24_16-24-49_1793696518058_gy5x.jpg",
+      "/uploads/photo_2026-10-24_16-24-53_1793696518080_vb9o.jpg"
+    ]
+  },
+  {
+    "url": "/uploads/photo_2026-10-24_16-18-00_1793199734884_lhkx.jpg",
+    "publicId": "local_photo_2026-10-24_16-18-00_1793199734884_lhkx.jpg",
+    "type": "PHOTO",
+    "category": "FASHION_MODEL",
+    "featured": false,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait",
+    "id": "m-1793199734984-3wgl0",
+    "images": [
+      "/uploads/photo_2026-10-24_16-18-00_1793199734884_lhkx.jpg",
+      "/uploads/photo_2026-10-24_16-18-04_1793199734912_tn3g.jpg",
+      "/uploads/photo_2026-10-24_16-18-09_1793199734922_pwpm.jpg"
+    ]
+  },
+  {
+    "url": "/uploads/photo_2026-10-24_16-19-59_1793196788809_i2vr.jpg",
+    "publicId": "local_photo_2026-10-24_16-19-59_1793196788809_i2vr.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "featured": false,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait",
+    "id": "m-1793196788936-92hap",
+    "caption": "",
+    "captionEn": "",
+    "captionAm": "",
+    "images": [
+      "/uploads/photo_2026-10-24_16-19-59_1793196788809_i2vr.jpg",
+      "/uploads/photo_2026-10-24_16-19-53_1793199762658_bsy6.jpg",
+      "/uploads/photo_2026-10-24_16-19-56_1793199762660_p2yr.jpg"
+    ]
+  },
+  {
+    "id": "m-1793191562991-3aasb",
+    "url": "/uploads/photo_2026-10-24_16-24-42_1793191562789_pkan.jpg",
+    "images": [
+      "/uploads/photo_2026-10-24_16-24-42_1793191562789_pkan.jpg",
+      "/uploads/photo_2026-10-24_16-24-35_1793191562783_ejkl.jpg",
+      "/uploads/photo_2026-10-24_16-24-28_1793191562776_qspn.jpg"
+    ],
+    "publicId": "local_photo_2026-10-24_16-24-42_1793191562789_pkan.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "caption": "Studio Portrait Photoshoot (3 Shots)",
+    "captionEn": "Studio Portrait Photoshoot (3 Shots)",
+    "captionAm": "የስቱዲዮ ግላዊ ፎቶ ስብስብ (3 ፎቶዎች)",
+    "featured": true,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait"
+  },
+  {
+    "id": "m-1793191523346-uewoo",
+    "url": "/uploads/photo_2026-10-24_16-19-48_1793191523212_kk6l.jpg",
+    "images": [
+      "/uploads/photo_2026-10-24_16-19-48_1793191523212_kk6l.jpg",
+      "/uploads/photo_2026-10-24_16-19-45_1793191523208_nnal.jpg",
+      "/uploads/photo_2026-10-24_16-19-43_1793191523206_4ael.jpg"
+    ],
+    "publicId": "local_photo_2026-10-24_16-19-48_1793191523212_kk6l.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "caption": "Classic Studio Poses (3 Shots)",
+    "captionEn": "Classic Studio Poses (3 Shots)",
+    "captionAm": "የተለያዩ የስቱዲዮ አቀማመጦች (3 ፎቶዎች)",
+    "featured": true,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "center",
+    "aspect": "portrait"
+  },
+  {
+    "id": "m-1793191593677-j5tqi",
+    "url": "/uploads/photo_2026-10-24_16-19-15_1793191593553_p157.jpg",
+    "images": [
+      "/uploads/photo_2026-10-24_16-19-15_1793191593553_p157.jpg",
+      "/uploads/photo_2026-10-24_16-19-12_1793191593551_ue4o.jpg"
+    ],
+    "publicId": "local_photo_2026-10-24_16-19-15_1793191593553_p157.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "caption": "Personal Studio Collection (2 Shots)",
+    "captionEn": "Personal Studio Collection (2 Shots)",
+    "captionAm": "የግል ስቱዲዮ ፎቶ ቀረፃ (2 ፎቶዎች)",
+    "featured": false,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait"
+  },
+  {
+    "id": "m-1793191487685-whdq8",
+    "url": "/uploads/photo_2026-10-24_16-19-39_1793191487581_vq7x.jpg",
+    "images": [
+      "/uploads/photo_2026-10-24_16-19-39_1793191487581_vq7x.jpg",
+      "/uploads/photo_2026-10-24_16-19-35_1793191487575_n5zb.jpg"
+    ],
+    "publicId": "local_photo_2026-10-24_16-19-39_1793191487581_vq7x.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "caption": "Creative Expression Series",
+    "captionEn": "Creative Expression Series",
+    "captionAm": "የፈጠራ ስቱዲዮ ፎቶዎች",
+    "featured": false,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait"
+  },
+  {
+    "id": "m-1793191347668-f80wy",
+    "url": "/uploads/photo_2026-10-24_16-17-45_1793191347509_ojpb.jpg",
+    "images": [
+      "/uploads/photo_2026-10-24_16-17-45_1793191347509_ojpb.jpg",
+      "/uploads/photo_2026-10-24_16-17-17_1793191347492_a1h4.jpg"
+    ],
+    "publicId": "local_photo_2026-10-24_16-17-45_1793191347509_ojpb.jpg",
+    "type": "PHOTO",
+    "category": "STUDIO_PORTRAITS",
+    "caption": "Portrait Angles (2 Shots)",
+    "captionEn": "Portrait Angles (2 Shots)",
+    "captionAm": "የተለያዩ የፊት ገፅታ ፎቶዎች (2 ፎቶዎች)",
+    "featured": false,
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait"
+  },
+  {
+    "id": "m-upload-4",
+    "url": "/uploads/photo_2026-10-24_16-17-54_1793140603069_tc0s.jpg",
+    "images": [
+      "/uploads/photo_2026-10-24_16-17-54_1793140603069_tc0s.jpg",
+      "/uploads/photo_2026-10-24_16-17-57_1793140603074_q323.jpg"
+    ],
+    "publicId": "local_photo_2026-10-24_16-17-54_1793140603069_tc0s.jpg",
+    "type": "PHOTO",
+    "category": "WEDDINGS",
+    "featured": true,
+    "caption": "Wedding Couple Moments (2 Shots)",
+    "captionEn": "Wedding Couple Moments (2 Shots)",
+    "captionAm": "የሰርግ በዓል የሙሽሮች ፎቶ (2 ፎቶዎች)",
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "portrait"
+  },
+  {
+    "id": "m-1793145167568-tdehr",
+    "url": "/uploads/Download__1__1793145167419_hnt1.mp4",
+    "publicId": "local_Download__1__1793145167419_hnt1.mp4",
+    "type": "VIDEO",
+    "category": "VIDEOS",
+    "featured": false,
+    "caption": "Cinematic Studio Video",
+    "captionEn": "Cinematic Studio Video",
+    "captionAm": "የሲኒማቲክ ስቱዲዮ ቪዲዮ",
+    "width": 720,
+    "height": 1080,
+    "fit": "cover",
+    "position": "top",
+    "aspect": "landscape"
+  },
+  {
+    "id": "m-6",
+    "url": "https://res.cloudinary.com/demo/image/upload/q_auto,f_auto/samples/landscapes/girl-urban-view.jpg",
+    "publicId": "samples/fashion-sample",
+    "type": "PHOTO",
+    "category": "FASHION_MODEL",
+    "caption": "Editorial Fashion Shoot",
+    "captionEn": "Editorial Fashion Shoot",
+    "captionAm": "ዘመናዊ የፋሽን እና ሞዴሊንግ ፎቶ",
+    "featured": true,
+    "position": "top"
+  }
+]

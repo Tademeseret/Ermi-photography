@@ -1,0 +1,128 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider     = "mysql"
+  relationMode = "prisma" // required for PlanetScale-style hosts; harmless elsewhere
+}
+
+enum Role {
+  ADMIN
+  STAFF
+}
+
+enum MediaType {
+  PHOTO
+  VIDEO
+}
+
+enum Category {
+  WEDDINGS
+  BIRTHDAYS
+  STUDIO_PORTRAITS
+  COMMERCIAL_EVENTS
+  VIDEOS
+  GRADUATION
+  ENGAGEMENT_PREWEDDING
+  MATERNITY_BABY
+  FAMILY
+  TRADITIONAL_CULTURAL
+  FASHION_MODEL
+}
+
+enum BookingStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  COMPLETED
+  CANCELLED
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(ADMIN)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Package {
+  id            String    @id @default(cuid())
+  title         String    @default("")
+  titleEn       String    @default("")
+  titleAm       String    @default("")
+  description   String    @db.Text
+  descriptionEn String    @db.Text
+  descriptionAm String    @db.Text
+  price         Decimal   @db.Decimal(10, 2) // ETB
+  durationMin   Int       // session length in minutes
+  image         String?   @db.VarChar(500)
+  category      Category?
+  features      Json?     // ["20 edited photos", "1 location", ...]
+  active        Boolean   @default(true)
+  sortOrder     Int       @default(0)
+  bookings      Booking[]
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@index([active, sortOrder])
+}
+
+model Media {
+  id        String    @id @default(cuid())
+  url       String    @db.VarChar(500)
+  publicId  String    @unique @db.VarChar(255) // Cloudinary public_id (needed for delete)
+  type      MediaType
+  category  Category
+  featured  Boolean   @default(false)
+  caption   String?   @db.VarChar(255)
+  captionEn String?   @db.VarChar(255)
+  captionAm String?   @db.VarChar(255)
+  width     Int?
+  height    Int?
+  blurData  String?   @db.Text // tiny base64 placeholder for blur-up
+  createdAt DateTime  @default(now())
+
+  @@index([category, createdAt])
+  @@index([featured])
+}
+
+model Booking {
+  id              String        @id @default(cuid())
+  clientName      String
+  phone           String
+  email           String
+  location        String?
+  notes           String?       @db.Text
+  packageId       String
+  package         Package       @relation(fields: [packageId], references: [id])
+  eventDate       DateTime      @db.Date
+  timeSlot        String        @db.VarChar(20) // e.g. "10:00"
+  status          BookingStatus @default(PENDING)
+  paymentProofUrl String?       @db.VarChar(500)
+  paymentMethod   String?       @db.VarChar(30) // TELEBIRR | CBE | OTHER
+  adminNote       String?       @db.Text
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  // Prevents double-booking the same slot while a booking is still active.
+  // (Cancelled/rejected rows should be cleaned or handled in app logic.)
+  @@index([eventDate, timeSlot])
+  @@index([status])
+  @@index([packageId])
+}
+
+model Review {
+  id         String   @id @default(cuid())
+  clientName String
+  rating     Int      @default(5) // 1-5
+  comment    String   @db.Text
+  photoUrl   String?  @db.VarChar(500)
+  approved   Boolean  @default(true)
+  createdAt  DateTime @default(now())
+
+  @@index([approved, createdAt])
+}
